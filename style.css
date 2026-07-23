@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    padding: 35px 143px;
+    color: aliceblue;
+    background: linear-gradient(130deg, rgba(173, 97, 255, 1) 0%, rgb(37, 104, 163) 45%, rgb(27, 160, 115) 100%);
+    background-repeat: no-repeat;
+    height: 100%;
+}
+
+h1 {
+    font-size: 64px;
+    font-weight: 500;
+}
+
+
+div {
+    margin-top: 26px;
+}
+
+.btn-link {
+    text-decoration: none;
+}
+
+.btn {
+    background: #2a64b4;
+    border: none;
+    border-color: blueviolet;
+    padding: 14px 28px;
+    border-radius: 20px;
+    font-family: "RobotoSlab", serif;
+    font-size: 18px;
+    color: #fff;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-shadow:
+        0 6px 0 #212877,
+        0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 #212877;
+}
+
+.btn-next {
+    background: #303aa8;
+    box-shadow:
+        0 6px 0 #212877,
+        0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-prev {
+    background: #3f47a5;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    margin-left: 35px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 36px;
+}
+
+td,
+th {
+    border: 1px solid #fff;
+    padding: 20px;
+}
+
+td {
+    font-size: 24px;
+}
+
+th {
+    background-color: cadetblue;
+    font-size: 28px;
+}
